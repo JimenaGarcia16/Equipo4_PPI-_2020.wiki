@@ -1,2 +1,14 @@
-# **PROBLEMA DEL PROYECTO**
-## Creemos que para los docentes hacer a diario anotaciones a mano les toma tiempo del cual ese tiempo lo pueden invertir en las clases. Como el papel no ayuda con el medio ambiente esto seria una gran ayuda por lo que ese papel de anotaciones ya no estaría físicamente sino virtualmente. También notamos que muchas anotaciones se perdían por lo que no se le hacia el debido proceso al alumno por su falta disciplinaria.
+# **SITUACIÓN DEL PROBLEMA
+## En la institución educativa Santa Elena encontramos un gran
+problema de gasto de papel innecesario, malgasto de tiempo en
+hacer manualmente las anotaciones y perdida de muchas, de las
+cuales no se tenía su debido proceso. También notamos que en
+el colegio muchos estudiantes no tenían conocimiento de
+información necesaria como la función de los consejos
+educativos y sus integrantes. Al nosotros crear esta aplicación
+ayudamos con el medio ambiente, el ahorro de tiempo de los
+docentes y conocimiento de cierta información, al hacer las
+anotaciones también se llevará su seguimiento requerido del
+cual es que si el estudiante lleva más de 3 anotaciones se
+empieza a llevar su debido proceso para que así el estudiante
+recapacite y tenga en cuenta sus faltas y las mejore.
