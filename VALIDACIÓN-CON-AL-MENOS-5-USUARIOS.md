@@ -1,1 +1,2 @@
-![VALIDACIÓN](https://drive.google.com/file/d/1yMR-AXPPKbuWu_YeF9mH1uFySyZdBjkW/view?usp=sharing)
+# VALIDACIÓN 
+![VALIDACIÓN](https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/2020-07-01%20(2).png)
