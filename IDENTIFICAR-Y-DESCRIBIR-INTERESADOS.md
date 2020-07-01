@@ -1,2 +1,7 @@
-## Nuestra aplicación consiste en crear una plataforma de la cual se facilitará el documento de anotaciones donde el docente la puede realizar como normalmente  lo hace en la hoja, al hacer la respectiva anotación se le informará al alumno y se llevará un seguimiento de sus faltas tanto el profesor como el alumno. También faclitará todos los consejos educativos que hay en el colegio, por quienes estan conformados y cual es su debido intrés para una mejor institución. La aplicación avisará al docente cuando el alumno tiene más de 3 anotaciones para así tener un buen seguimiento y hacer su debido proceso.La aplicación en el menú resaltrá los valores institucionales.
-## Desarrollar una plataforma para los docentes y alumnos, donde se facilitará la elaboración de las anotaciones, y se brindará información importante del colegio.
+# IDENTIFICACIÓN DE LOS INTERESADOS
+![IDENTIFICACIÓN DE LOS INTERESADOS](https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/Descripcion%20de%20los%20interesados.jpeg)
+
+
+
+# DESCRIPCIÓN DE LOS INTERESADOS
+![DESCRIPCIÓN DE LOS INTERESADOS ](https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/Identificar%20interesados.jpeg)
