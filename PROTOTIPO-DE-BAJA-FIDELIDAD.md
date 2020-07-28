@@ -1,0 +1,1 @@
+# **BAJA FIDELIDAD**![](https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/PROTORIPO%20DE%20BAJA%20FIDELIDAD..png)
