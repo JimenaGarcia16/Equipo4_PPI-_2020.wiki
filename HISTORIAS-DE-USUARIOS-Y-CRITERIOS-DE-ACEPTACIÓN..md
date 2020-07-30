@@ -1,1 +1,3 @@
-# **CUADRO DE HISTORIAS DE USUARIOS** [Cuadro](https://docs.google.com/spreadsheets/d/16JEvw_98n2qJ48UCJYXmasPZahLFpDGMxp2t-R1to4s/edit?usp=sharing)
+# **CUADRO DE HISTORIAS DE USUARIOS** 
+![](https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/tablero%201.png)
+![](https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/tablero%202.png)
