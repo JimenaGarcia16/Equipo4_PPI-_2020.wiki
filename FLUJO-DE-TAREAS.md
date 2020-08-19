@@ -1,0 +1,5 @@
+![](https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/flujo%20de%20tareas%201.jpeg)
+![](https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/flujo%20de%20tareas%202.jpeg)
+![](https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/flujo%20de%20tareas%203.jpeg)
+![](https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/flujo%20de%20tareas%204.jpeg)
+![](https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/flujo%20de%20tareas%205.jpeg)
