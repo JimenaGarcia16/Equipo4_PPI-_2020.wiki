@@ -1,5 +1,5 @@
-[MODELO RELACION](https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/2020-11-05.png)
-[MODELO RELACION]( https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/2020-11-05%20(1).png)
+[MODELO RELACION](https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/2020-11-05.png) ( https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/2020-11-05%20(1).png)
+
 [1](https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/2020-09-17%20(9).png)
 [2](https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/2020-09-17%20(19).png)
 [3](https://github.com/JimenaGarcia16/Equipo4_PPI-_2020/blob/master/2020-09-17%20(18).png)
